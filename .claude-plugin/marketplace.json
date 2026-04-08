@@ -2,6 +2,6 @@
   "name": "secure-setup",
   "owner": {"name": "ORBWEVA"},
   "plugins": [
-    {"name":"secure-setup","source":".","description":"Project security setup — SSH keys, Git hygiene, .gitignore, .env management, mentor access, and repo structure.","version":"1.0.0","author":{"name":"ORBWEVA"},"repository":"https://github.com/ORBWEVA/secure-setup"}
+    {"name":"secure-setup","source":{"source":"github","repo":"ORBWEVA/secure-setup"},"description":"Project security setup — SSH keys, Git hygiene, .gitignore, .env management, mentor access, and repo structure.","version":"1.0.0","author":{"name":"ORBWEVA"}}
   ]
 }
